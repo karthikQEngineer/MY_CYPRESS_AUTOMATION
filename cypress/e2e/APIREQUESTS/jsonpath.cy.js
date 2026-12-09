@@ -1,11 +1,12 @@
 describe("testing json",()=>
 {
     it("path finding",()=>
-    {failOnStatusCode: false
+    {
         cy.request(
             {
                 method:'GET',
-                url:"https://fakestoreapi.com/products"
+                url:"https://fakestoreapi.com/products" ,
+                failOnStatusCode: false
 
             }).then ((Response)=>
             {

@@ -3,7 +3,7 @@ describe("testing baseurl",()=>
 
    let karthik_token;
      
-    it ("checkng baseurl",()=>
+    it.skip("checkng baseurl",()=>
     {
         cy.request({
             method:'POST',

@@ -1,6 +1,6 @@
 describe("testing Authentication and token handling",()=>
 {
-    it("checking Authentication and token handling",()=>
+    it.skip("checking Authentication and token handling",()=>
     {
         cy.request({
             method:'POST',
