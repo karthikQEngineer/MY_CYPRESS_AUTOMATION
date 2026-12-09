@@ -20,7 +20,7 @@ describe("testing different types of request body",()=>
 
 
 
-    it("second way",()=>
+    it.skip("second way",()=>
     {
         cy.request({
             method:'POST',

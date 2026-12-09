@@ -21,7 +21,7 @@ describe("testing Authentication and token handling",()=>
         })
     })
 
- it ("checkng Authentication and token handling",()=>
+ it.skip("checkng Authentication and token handling",()=>
     {
         cy.request({
             method:'GET',

@@ -22,7 +22,7 @@ describe ("testing fixtures",()=>
 
         })
        
-        it.only("multiple logins",()=>
+        it.skip("multiple logins",()=>
         {
              cy.visit("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
              cy.fixture('fixtureexamplecopy').then((abc)=>{

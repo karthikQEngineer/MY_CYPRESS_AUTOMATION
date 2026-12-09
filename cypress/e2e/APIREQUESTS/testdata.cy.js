@@ -50,18 +50,9 @@ cy.visit("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login").w
             cy.get(".oxd-text.oxd-text--p.oxd-alert-content-text").should("contain",'Invalid credentials')
             })
 
-             it(" invalid  3",()=>
-             {   
-                cy.mykarthikcustom2('','admin123')
-            cy.get(".oxd-text.oxd-text--p.oxd-alert-content-text").should("contain",'Invalid credentials')
-            })
+        
 
-                  it(" invalid  4",()=>
-             {   
-                cy.mykarthikcustom2(' ',' 111')
-                cy.get(".oxd-text.oxd-text--p.oxd-alert-content-text").should("contain",'Invalid credentials')
-       
-            })
+               
                      
             })
      

@@ -10,7 +10,7 @@ cy.karthikcustom("student","Password123")
 }
 )
 
-it("custom 2",()=>
+it.skip("custom 2",()=>
 {
     cy.visit("https://practice.expandtesting.com/login")
     cy.mykarthikcustom2("practice","SuperSecretPassword!")

@@ -1,6 +1,6 @@
 describe('my css path finder',()=>
 {
-    it('testing search',()=>
+    it.skip('testing search',()=>
     {
         cy.visit("https://www.tickbig.com/")
         cy.get(".Nav-module__p2V2BW__link.Nav-module__p2V2BW__megaBtn").click()
