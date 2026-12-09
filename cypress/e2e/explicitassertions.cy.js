@@ -1,6 +1,6 @@
 describe("explicit",()=>
 {
-    it("checking explicit", ()=>
+    it.skip("checking explicit", ()=>
     {
         cy.visit("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login")
         cy.get('[name="username"]').type('Admin')

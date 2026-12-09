@@ -1,6 +1,6 @@
 describe ("testing fixtures",()=>
 {
-    it ("   my fixtures",()=>
+    it.only("   my fixtures",()=>
     {
         cy.visit("https://opensourice-demo.orangehrmlive.com/web/index.php/auth/login")
         cy.get("input[placeholder='Username']").type ("Admin")

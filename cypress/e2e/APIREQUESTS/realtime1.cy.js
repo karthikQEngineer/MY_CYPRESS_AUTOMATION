@@ -1,9 +1,6 @@
 describe("testing Authentication and token handling",()=>
 {
-
-   
-     let karthik_token=Response.body.accessToken;
-    it ("checkng Authentication and token handling",()=>
+    it("checking Authentication and token handling",()=>
     {
         cy.request({
             method:'POST',
@@ -16,28 +13,23 @@ describe("testing Authentication and token handling",()=>
         }).then ((Response)=>
         {
             expect(Response.status).to.eq(200)
-            
-           
-        })
-    })
-
- it.skip("checkng Authentication and token handling",()=>
-    {
-        cy.request({
-            method:'GET',
-            url:'/get/details',
-           headers:
-           {
-            'authorization':'bearer '+ karthik_token
-           }
-        }).then ((Response)=>
-        {
-            expect(Response.status).to.eq(200)
             expect(Response.body).to.have.property("accessToken")
-            expect(Response.body.accessToken).to.eq(karthik_token)
-            
-           
+
+            const karthik_token = Response.body.accessToken
+
+            cy.request({
+                method:'GET',
+                url:'/get/details',
+                headers:
+                {
+                    'authorization':'Bearer '+ karthik_token
+                }
+            }).then ((GetResponse)=>
+            {
+                expect(GetResponse.status).to.eq(200)
+                expect(GetResponse.body).to.have.property("accessToken")
+                expect(GetResponse.body.accessToken).to.eq(karthik_token)
+            })
         })
     })
-
 })
