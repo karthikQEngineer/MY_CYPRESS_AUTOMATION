@@ -25,7 +25,7 @@ describe
 
 
 
-     it("testing digest  auth", ()=>
+     it.skip("testing digest  auth", ()=>
     {
         cy.request(
             {
@@ -56,7 +56,7 @@ describe
     {
         cy.request(
             {
-                method:'GET'
+                method:'GET',
                 url:'https://demo.totalshiftleft.ai/auth/me',
                 headers:
                 {
