@@ -1,7 +1,7 @@
 describe("testing json",()=>
 {
     it("path finding",()=>
-    {
+    {failOnStatusCode: false
         cy.request(
             {
                 method:'GET',

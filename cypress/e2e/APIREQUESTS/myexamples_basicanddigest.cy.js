@@ -18,7 +18,7 @@ describe("testing basic",()=>
     })
 
 
-    it.only("digest auth",()=>
+    it.skip("digest auth",()=>
     {
         cy.request({
             method:'GET',

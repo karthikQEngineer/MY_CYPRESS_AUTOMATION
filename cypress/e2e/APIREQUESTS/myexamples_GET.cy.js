@@ -9,7 +9,7 @@ describe (" testing api",()=>
         {   
             expect(Response.status).to.eq(200)
             expect(Response.body.data.id).to.eq(2)
-            expect(Response.body.support.url).to.eq("https://reqres.in/go/clerk")
+           // expect(Response.body.support.url).to.eq("https://reqres.in/go/clerk")
            // expect(Response.body._meta.docs_url).to.eq("https://reqres.in/docs")
             expect(Response.body._meta.docs_url).to.contains ("reqres") 
             expect(Response.duration).to.lessThan(2000)

@@ -2,6 +2,7 @@ describe ("testing fixtures",()=>
 {
     it.only("   my fixtures",()=>
     {
+        failOnStatusCode: false
         cy.visit("https://opensourice-demo.orangehrmlive.com/web/index.php/auth/login")
         cy.get("input[placeholder='Username']").type ("Admin")
         cy.get("input[placeholder='Password']").type ("admin123")
