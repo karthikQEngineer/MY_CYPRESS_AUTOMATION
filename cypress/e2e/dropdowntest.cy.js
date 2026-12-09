@@ -3,7 +3,7 @@ describe("testing dropdown",()=>
  it .only("country dropdown",()=>
 {
 
-    cy.visit("https://testautomationpractice.blogspot.com/")
+    cy.visit("https://testautomationpractice.blogspot.com/").wait(4000)
     cy.get("#country").select('India').should("have.value",'india')
     cy.screenshot()
 }
