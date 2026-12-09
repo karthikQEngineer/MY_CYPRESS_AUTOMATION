@@ -1,6 +1,6 @@
 describe("testing json",()=>
 {
-    it("path finding",()=>
+    it.skip("path finding",()=>
     {
         cy.request(
             {

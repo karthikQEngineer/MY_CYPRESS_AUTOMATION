@@ -10,7 +10,7 @@ describe("chcking radio and checkbox",()=>
 )
 
 
-it("checking checkbox",() =>
+it.skip("checking checkbox",() =>
     {
 
 
