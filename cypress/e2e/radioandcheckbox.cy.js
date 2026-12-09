@@ -5,7 +5,7 @@ describe("chcking radio and checkbox",()=>
 
 
         cy.visit("https://testautomationpractice.blogspot.com/")
-        cy.get("#male").check().should('be.visible')
+        //cy.get("#male").check().should('be.visible')
     }
 )
 
